@@ -13,3 +13,19 @@ tp_ba_submit_task  任务表
 tp_ba_submit_task_main 主任务表
 tp_ba_submit_commission 委托表
 
+create table tp_ba_submit_entrust
+(
+   id                   int,
+   reprot_code          varchar(32),
+   submit_code          varchar(32),
+   dispose_user_code    varchar(32),
+   dispose_user         varchar(100),
+   trustee_user_code    varchar(32),
+   trustee_user         varchar(100),
+   start_time           datetime,
+   end_time             datetime,
+   status               varchar(32),
+   del_flag             char,
+   submit_nuit          varchar(100),
+   role                 varchar(32)
+);
