@@ -1,0 +1,15 @@
+报表报送模块新建的表
+tp_ba_submit_task_file 附件上传
+tp_ba_submit_back_record 任务退回
+tp_account_management 台账管理的主表
+tp_account_management_log 台账管理的日志表
+
+tp_ba_reportname_to_company 报送单位和报表名称的映射表
+tp_ba_reportname_to_company_child 报送单位和报表名称的映射表 子表
+
+tp_ba_submit_configuration 报表报送的配置表
+
+tp_ba_submit_task  任务表
+tp_ba_submit_task_main 主任务表
+tp_ba_submit_commission 委托表
+
